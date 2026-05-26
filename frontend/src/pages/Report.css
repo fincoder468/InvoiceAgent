@@ -1,0 +1,51 @@
+.report-page { max-width: 860px; display: flex; flex-direction: column; gap: 1.5rem; }
+
+.report-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  padding-bottom: 1.5rem; border-bottom: 1px solid var(--border);
+}
+.report-id     { font-family: var(--font-mono); font-size: .8rem; color: var(--muted); }
+.report-vendor { font-size: 1.6rem; font-weight: 600; margin-top: .2rem; }
+
+.badge {
+  padding: .3rem .8rem; border-radius: 20px; font-size: .75rem;
+  font-weight: 600; font-family: var(--font-mono); letter-spacing: .05em;
+}
+.badge-success { background: #052e16; color: var(--success); border: 1px solid var(--success); }
+.badge-warning { background: #1c1005; color: var(--warning); border: 1px solid var(--warning); }
+.badge-danger  { background: #1f0a0a; color: var(--danger);  border: 1px solid var(--danger); }
+.badge-muted   { background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1.25rem;
+}
+.card h3 { font-size: .85rem; font-weight: 600; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1rem;
+  display: flex; align-items: center; gap: .5rem; }
+
+dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem .75rem; font-size: .875rem; }
+dt { color: var(--muted); }
+dd { font-family: var(--font-mono); }
+
+.line-table { width: 100%; border-collapse: collapse; font-size: .82rem; }
+.line-table th, .line-table td { padding: .4rem .5rem; text-align: left; }
+.line-table th { color: var(--muted); border-bottom: 1px solid var(--border); }
+.line-table tr:hover td { background: rgba(255,255,255,.02); }
+
+.anomalies { grid-column: span 2; }
+.none { color: var(--success); font-size: .875rem; }
+
+.anomaly-row {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: .6rem 0; border-bottom: 1px solid var(--border);
+  font-size: .85rem;
+}
+.anomaly-row:last-child { border-bottom: none; }
+.anomaly-type   { font-family: var(--font-mono); color: var(--danger); min-width: 200px; font-size: .78rem; }
+.anomaly-detail { color: var(--muted); }
+
+.back-link { color: var(--muted); font-size: .875rem; text-decoration: none; }
+.back-link:hover { color: var(--accent); }

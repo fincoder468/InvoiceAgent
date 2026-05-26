@@ -1,0 +1,56 @@
+.upload-page { max-width: 680px; }
+.page-title  { font-size: 1.75rem; font-weight: 600; margin-bottom: .5rem; }
+.page-sub    { color: var(--muted); margin-bottom: 2rem; font-size: .9rem; }
+
+.upload-form { display: flex; flex-direction: column; gap: 1rem; }
+
+.tabs { display: flex; gap: .5rem; }
+.tab  {
+  padding: .4rem 1rem; border-radius: 6px; border: 1px solid var(--border);
+  background: transparent; color: var(--muted); cursor: pointer; font-size: .85rem;
+  transition: all .2s;
+}
+.tab.active { border-color: var(--accent); color: var(--accent); }
+
+.invoice-input {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; color: var(--text);
+  font-family: var(--font-mono); font-size: .82rem;
+  padding: 1rem; resize: vertical; line-height: 1.6;
+  transition: border-color .2s;
+}
+.invoice-input:focus { outline: none; border-color: var(--accent); }
+
+.file-label {
+  color: var(--muted); font-size: .85rem; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.file-label:hover { color: var(--accent); }
+
+.file-display {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1rem;
+}
+.file-display button {
+  background: none; border: none; color: var(--danger);
+  cursor: pointer; font-size: .82rem;
+}
+
+.error-box {
+  background: #1f0a0a; border: 1px solid var(--danger);
+  border-radius: 6px; padding: .75rem 1rem;
+  color: var(--danger); font-size: .85rem;
+}
+
+.btn-primary {
+  padding: .75rem 1.5rem; border-radius: 8px;
+  background: var(--accent); color: #000;
+  font-weight: 600; font-size: .9rem;
+  border: none; cursor: pointer;
+  transition: opacity .2s, transform .1s;
+  align-self: flex-start;
+}
+.btn-primary:hover    { opacity: .85; }
+.btn-primary:active   { transform: scale(.98); }
+.btn-primary:disabled { opacity: .4; cursor: not-allowed; }
